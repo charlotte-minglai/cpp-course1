@@ -13,6 +13,7 @@
 | 第三次 | [实验/work3](实验/work3) | 数据的共享与保护 | [src](实验/work3/src) | [docx](实验/work3/report/2025302183225_徐维鑫_第三次实验报告.docx) / [PDF](实验/work3/report/2025302183225_徐维鑫_第三次实验报告.pdf) |
 | 第四次 | [实验/work4](实验/work4) | 数组、指针和字符串 | [src](实验/work4/src) | [docx](实验/work4/report/2025302183225_徐维鑫_第四次实验报告.docx) / [PDF](实验/work4/report/2025302183225_徐维鑫_第四次实验报告.pdf) |
 | 第五次 | [实验/work5](实验/work5) | 类的继承 | [src](实验/work5/src) | [docx](实验/work5/report/2025302183225_徐维鑫_第五次实验报告.docx) / [PDF](实验/work5/report/2025302183225_徐维鑫_第五次实验报告.pdf) |
+| 第六次 | [实验/work6](实验/work6) | 多态性 | [src](实验/work6/src) | [docx](实验/work6/report/2025302183225_徐维鑫_第六次实验报告.docx) / [PDF](实验/work6/report/2025302183225_徐维鑫_第六次实验报告.pdf) |
 
 ### 二、课后作业（`课后作业/`）
 
@@ -36,7 +37,8 @@ cpp-course1/
 │   ├── work2/                    # 第二次实验：函数与 IDE 调试
 │   ├── work3/                    # 第三次实验：数据的共享与保护
 │   ├── work4/                    # 第四次实验：数组、指针和字符串
-│   └── work5/                    # 第五次实验：类的继承
+│   ├── work5/                    # 第五次实验：类的继承
+│   └── work6/                    # 第六次实验：多态性
 └── 课后作业/
     ├── README.md                 # 36 次课后作业索引
     ├── _模板与规范.md            # 作业整理规范
@@ -67,7 +69,7 @@ g++ -std=c++17 -Wall -Wextra -fexec-charset=GBK *.cpp -o app.exe
 
 `-fexec-charset=GBK` 用于让中文在 Windows 控制台正常显示。
 
-实验 work3、work4 使用多文件结构，需要把同一题目目录下的所有 `.cpp` 一起编译。例如：
+实验 work3、work4、work6 使用多文件结构，需要把同一题目目录下的所有 `.cpp` 一起编译。例如：
 
 ```bash
 cd 实验/work3/src/01_static_data_member
@@ -75,7 +77,7 @@ g++ -std=c++11 -Wall -Wextra -fexec-charset=GBK *.cpp -o app.exe
 ./app.exe
 ```
 
-`06_friend_classes` 必须把 `XYZ.cpp` 与 `main.cpp` 一起编译；work4 的 `10_bank_account` 需要同时编译 `date.cpp`、`account.cpp`、`main.cpp`。
+`06_friend_classes` 必须把 `XYZ.cpp` 与 `main.cpp` 一起编译；work4 的 `10_bank_account` 需要同时编译 `date.cpp`、`account.cpp`、`main.cpp`；work6 的 `01_trapz_integration` 需要 `Trapzint.cpp` 与 `intmain.cpp` 一起编译，`02_bank_account_polymorphism` 需要同时编译 `date.cpp`、`account.cpp`、`savingsaccount.cpp`、`creditaccount.cpp`、`main.cpp`。
 
 ## 在 VSCode 中调试
 
