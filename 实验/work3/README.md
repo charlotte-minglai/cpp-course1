@@ -235,7 +235,7 @@ h 加 10 后：i = 16
 每个题目一个目录。多文件程序要把该目录下所有 `.cpp` 一起编译：
 
 ```bash
-cd work3/src/01_static_data_member
+cd 实验/work3/src/01_static_data_member
 g++ -std=c++11 -Wall -Wextra -fexec-charset=GBK *.cpp -o app.exe
 ./app.exe
 ```

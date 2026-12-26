@@ -165,7 +165,7 @@ Total: 16531
 单文件程序：
 
 ```bash
-cd work4/src/01_static_vs_auto_array
+cd 实验/work4/src/01_static_vs_auto_array
 g++ -std=c++11 -Wall -Wextra -fexec-charset=GBK main.cpp -o app.exe
 ./app.exe
 ```
@@ -173,7 +173,7 @@ g++ -std=c++11 -Wall -Wextra -fexec-charset=GBK main.cpp -o app.exe
 多文件程序（`04`、`05`、`10`、`13`）需要把同一目录下所有 `.cpp` 一起编译，例如：
 
 ```bash
-cd work4/src/10_bank_account
+cd 实验/work4/src/10_bank_account
 g++ -std=c++11 -Wall -Wextra -fexec-charset=GBK date.cpp account.cpp main.cpp -o app.exe
 ./app.exe
 ```
